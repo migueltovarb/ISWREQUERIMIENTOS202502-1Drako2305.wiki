@@ -1,23 +1,33 @@
-Esta aplicacion es un software de gestion empresarial diseñado para centralizar y optimizar el proceso de atencion de reclamos. Permite que los clientes registren sus inconvenientes de forma sencilla, que el personal  interno los atienda de manera organizada y priorizada, y que la administracicon tenga visibilidad total del proceso mediante reportes analitica avanzada.
+Mi nombres Drako David salir Torres y estoy encargado de realizar la aplicación de registro y seguimiento de reclamos. Esta aplicación es un software de gestión empresarial diseñado para centralizar y optimizar el proceso de atención de reclamos. Permite que los clientes registren sus inconvenientes de forma sencilla, que el personal  interno los atienda de manera organizada y priorizada, y que la administración tenga visibilidad total del proceso mediante reportes analítica avanzada.
 
 El sistema esta construido con enfoque en usabilidad, seguridad, trazabilidad y cumplimento normativo, garantizando que cada reclamo sea tratado con profesionalismo y que todos los datos personales sean protegidos conforme a la legislación vigente 
 
-****1.Introduccion ****
+# 1.Introduccion
+**Propósito del documento**
 
-**Propósito del documento **
-Este documento presenta la especificación de requisitos de software para la Aplicación de Registro y Seguimiento de Reclamos. Su objetivo es establecer de forma clara, concreta y especifica las funcionalidades, caracteristicas y restricciones del sistema para guiar el proceso de diseño, desarrollo y evaluacion
-Alcance del proyecto 
-Se desarrollara una aplicacion de escritorio y/o web con las siguientes capacidades.
+Este documento presenta la especificación de requisitos de software para la Aplicación de Registro y Seguimiento de Reclamos. Su objetivo es establecer de forma clara, concreta y especifica las funcionalidades, características y restricciones del sistema para guiar el proceso de diseño, desarrollo y evaluación.
+
+**Alcance del proyecto**
+Se desarrollara una aplicación de escritorio y/o web con las siguientes capacidades.
+
 * Registro completo de reclamos con evidencias digitales
-* Clasificacion y asignacion automatica de casos
+
+* Clasificación y asignación automática de casos
+
 * Seguimiento en tiempo real del estado de reclamos
-* Comunicacion bidireccional usuario-gestor mediante notificaciones 
-* Generacion de reportes y metricas de gestion 
-* Gestion de usuarios con roles diferenciados 
+
+* Comunicación bidireccional usuario-gestor mediante notificaciones 
+
+* Generación de reportes y métricas de gestión 
+
+* Gestión de usuarios con roles diferenciados 
+
 * Auditoria completa y cumplimiento de normativas de privacidad 
 
-****2. Descripción General****
+# 2. Descripción General
+
 **Visión del Producto**
+
 La Aplicación de Registro y Seguimiento de Reclamos es una solución integral que transforma el caótico proceso manual de atención de reclamos en un sistema organizado, transparente y eficiente.
 
 **Antes (Sin Sistema):**
@@ -45,6 +55,7 @@ La Aplicación de Registro y Seguimiento de Reclamos es una solución integral q
 * Cumplimiento normativo garantizado
 
 **Funciones Principales**
+
 El sistema proporciona capacidades en tres dimensiones:
 
 Para Usuarios Finales (Clientes):
@@ -87,8 +98,10 @@ Para Usuarios Finales (Clientes):
 
 * Garantizar respaldos y recuperación de datos
 
-****3. Requisitos Internos y Externos****
-Requisitos Externos
+# 3. Requisitos Internos y Externos
+
+**Requisitos Externos**
+
 Servicio de Correo (SMTP)
 
 * Enviar confirmaciones y notificaciones a clientes y personal
@@ -106,6 +119,7 @@ Servicio de Correo (SMTP)
 * Notificaciones urgentes por mensaje de texto
 
 **Requisitos Internos**
+
 Datos de Clientes
 
 * Información de contacto (nombre, correo, teléfono)
@@ -136,8 +150,10 @@ Datos de Clientes
 
 * Cumplimiento de Ley 1581 (Habeas Data)
 
-****4. Características del Sistema****
-** Interfaz de Usuario**
+# 4. Características del Sistema
+
+**Interfaz de Usuario**
+
 * Interfaz web responsive que se adapta a diferentes dispositivos
 
 * Acceso mediante navegador sin instalación adicional
@@ -156,6 +172,7 @@ Datos de Clientes
 * Recuperación de contraseña mediante correo electrónico
 
 * Registro y Seguimiento de Reclamos
+
 * Formulario de registro con validación de campos
 
 * Generación automática de número único para cada reclamo
@@ -165,6 +182,7 @@ Datos de Clientes
 * Consulta de estado en tiempo real mediante número de reclamo
 
 * Asignación y Gestión
+
 * Clasificación automática de reclamos por prioridad
 
 * Asignación automática a gestores especializados
@@ -174,6 +192,7 @@ Datos de Clientes
 * Reasignación manual si es necesario
 
 **Notificaciones y Comunicación**
+
 * Notificaciones automáticas por correo electrónico
 
 * Alertas sobre cambios de estado
@@ -183,6 +202,7 @@ Datos de Clientes
 * Registro de todas las acciones realizadas
 
 **Reportes y Análisis**
+
 * Generación de reportes con gráficos
 
 * Filtros por fecha, tipo, estado y responsable
@@ -192,6 +212,7 @@ Datos de Clientes
 * Métricas de desempeño del sistema
 
 **Administración del Sistema**
+
 * Panel de configuración para administradores
 
 * Gestión de categorías y tipos de reclamos
@@ -201,6 +222,7 @@ Datos de Clientes
 * Respaldos automáticos de datos
 
 **Seguridad**
+
 * Cifrado de datos sensibles
 
 * Control de acceso basado en roles
@@ -209,7 +231,8 @@ Datos de Clientes
 
 * Cumplimiento de normativa de protección de datos
 
-****5. Requisitos No Funcionales****
+# 5. Requisitos No Funcionales
+
 * El sistema debe responder en máximo 3 segundos.
 
 * El sistema debe estar disponible el 99.5% del tiempo.
