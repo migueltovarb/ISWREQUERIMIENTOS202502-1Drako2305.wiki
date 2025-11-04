@@ -1,3 +1,5 @@
+# Aplicación de registro y seguimiento de reclamos
+
 Mi nombre es  Drako David Salazar Torres y estoy encargado de realizar la aplicación de registro y seguimiento de reclamos de lo cual va a tratar mi proyecto final de semestre . Esta aplicación es un software de gestión empresarial diseñado para centralizar y optimizar el proceso de atención de reclamos. Permite que los clientes registren sus inconvenientes de forma sencilla, que el personal  interno los atienda de manera organizada y priorizada, y que la administración tenga visibilidad total del proceso mediante reportes analítica avanzada.
 
 El sistema esta construido con enfoque en usabilidad, seguridad, trazabilidad y cumplimento normativo, garantizando que cada reclamo sea tratado con profesionalismo y que todos los datos personales sean protegidos conforme a la legislación vigente 
