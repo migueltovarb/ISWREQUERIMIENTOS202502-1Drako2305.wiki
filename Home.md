@@ -1,27 +1,44 @@
-# Aplicación de registro y seguimiento de reclamos
+# ****Bienvenido al Proyecto de Registro y Seguimiento de Reclamos Empresariales****
 
-¡Hola! Soy Drako David Salazar Torres, estudiante de Ingeniería de Software. Este repositorio forma parte de mi proyecto final de semestre, cuyo objetivo es el desarrollo de una aplicación para registro y seguimiento de reclamos empresariales.
+¡Hola! ¿Qué tal? Soy Drako David Salazar Torres, actualmente estudiante de Ingeniería de Software y apasionado por las soluciones tecnológicas que transforman los procesos empresariales. Si estás leyendo esto, ¡bienvenido a mi espacio de trabajo académico y profesional! Este repositorio es el corazón de mi proyecto final de semestre, donde aplicaré todo lo aprendido para construir una aplicación robusta, práctica y alineada con las necesidades reales de gestión de reclamos.
 
-Esta aplicación está diseñada para centralizar y optimizar todo el proceso de atención de reclamos dentro de una organización. Los clientes pueden registrar fácilmente sus inconvenientes, el personal interno gestiona cada reclamo de forma organizada y priorizada, y la administración accede a reportes y análisis avanzados para mejorar la toma de decisiones.
+Sobre el proyecto
+El reto es claro: diseñar y desarrollar una aplicación de software que permita centralizar, optimizar y profesionalizar el proceso de atención de reclamos en una empresa. ¿Qué significa esto? Que los clientes podrán registrar sus incidentes fácilmente; el equipo interno responderá de manera ordenada, eficiente y priorizada; y la administración tendrá una ventana completa al proceso, accediendo a reportes analíticos para tomar mejores decisiones.
 
-El sistema se construye con un enfoque fuerte en usabilidad, seguridad, trazabilidad y cumplimiento normativo, garantizando que cada reclamo sea tratado profesionalmente y que los datos personales estén protegidos conforme a la legislación vigente.
+¿Por qué este sistema es diferente?
+Usabilidad: La interfaz está pensada para usuarios reales; cualquier persona podrá navegar, registrar o gestionar reclamos sin frustración ni complicaciones.
 
-En esta wiki de GitHub encontrarás toda la documentación relacionada con el proyecto, incluyendo:
+Seguridad y privacidad: Cada dato personal está protegido según la normatividad vigente. El historial y seguimiento de cada reclamo es completamente trazable y seguro.
 
-Descripción del problema y los objetivos del sistema.
+Trazabilidad y control: Nada queda sin seguimiento y todas las acciones realizadas están registradas para auditorías futuras.
 
-Análisis de requerimientos internos y externos.
+Cumplimiento normativo: El sistema está alineado con los requerimientos legales necesarios para el manejo responsable de datos y operaciones empresariales.
 
-Manuales de usuario y administrador.
+¿Qué vas a encontrar en esta wiki?
+Este espacio incluye toda la documentación y apoyo visual que respalda el desarrollo de la aplicación:
 
-Especificaciones técnicas y arquitectónicas.
+La justificación del proyecto y la problemática a resolver.
 
-Wireframes y ejemplos visuales.
+Objetivos generales y específicos.
 
-Resultados, evidencias y conclusiones del desarrollo.
+Análisis, descripción y modelado detallado de requerimientos internos y externos.
 
-Preguntas frecuentes y fuentes consultadas.
+Historias de usuario, casos de uso y diagramas explicativos.
 
-Este espacio de trabajo está pensado para que cualquier persona, sin importar su experiencia previa, pueda entender el propósito, la funcionalidad y el alcance de la aplicación. Si tienes alguna duda o sugerencia, no dudes en explorar las distintas secciones o contactarme por correo electrónico.
+Manuales claros para usuarios y administradores.
+
+Especificaciones técnicas y decisiones de arquitectura del software.
+
+Wireframes, prototipos y capturas de pantalla del sistema en distintas fases.
+
+Resultados, evidencias del desarrollo y conclusiones del trabajo.
+
+Preguntas frecuentes, aprendizajes y fuentes consultadas.
+
+¿Quién soy?
+Además de estudiante universitario, me defino como entusiasta en el desarrollo de software y la mejora continua. Este proyecto representa mi esfuerzo final del semestre, donde se ponen a prueba mis habilidades técnicas, mi enfoque en la experiencia de usuario y mi vocación por crear soluciones útiles y confiables.
+
+¿Por qué deberías explorar este proyecto?
+Ya seas profesor, compañero, empresario, curioso o entusiasta de la tecnología, aquí hallarás el camino completo desde la idea inicial hasta la implementación de la solución. Todo está documentado para que puedas entender, replicar o mejorar lo realizado. Si te surge cualquier inquietud, duda técnica o quieres aportar sugerencias, te invito a revisar la documentación y contactarme al correo [drakosalazar0623@gmail.com](mailto:drakosalazar0623@gmail.com).
 
 
