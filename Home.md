@@ -17,28 +17,29 @@ Cumplimiento normativo: El sistema está alineado con los requerimientos legales
 ¿Qué vas a encontrar en esta wiki?
 Este espacio incluye toda la documentación y apoyo visual que respalda el desarrollo de la aplicación:
 
-La justificación del proyecto y la problemática a resolver.
+* La justificación del proyecto y la problemática a resolver.
 
-Objetivos generales y específicos.
+* Objetivos generales y específicos.
 
-Análisis, descripción y modelado detallado de requerimientos internos y externos.
+* Análisis, descripción y modelado detallado de requerimientos internos y externos.
 
-Historias de usuario, casos de uso y diagramas explicativos.
+* Historias de usuario, casos de uso y diagramas explicativos.
 
-Manuales claros para usuarios y administradores.
+* Manuales claros para usuarios y administradores.
 
-Especificaciones técnicas y decisiones de arquitectura del software.
+* Especificaciones técnicas y decisiones de arquitectura del software.
 
-Wireframes, prototipos y capturas de pantalla del sistema en distintas fases.
+* Wireframes, prototipos y capturas de pantalla del sistema en distintas fases.
 
-Resultados, evidencias del desarrollo y conclusiones del trabajo.
+* Resultados, evidencias del desarrollo y conclusiones del trabajo.
 
-Preguntas frecuentes, aprendizajes y fuentes consultadas.
+* Preguntas frecuentes, aprendizajes y fuentes consultadas.
 
-¿Quién soy?
+# **¿Quién soy?**
 Además de estudiante universitario, me defino como entusiasta en el desarrollo de software y la mejora continua. Este proyecto representa mi esfuerzo final del semestre, donde se ponen a prueba mis habilidades técnicas, mi enfoque en la experiencia de usuario y mi vocación por crear soluciones útiles y confiables.
 
-¿Por qué deberías explorar este proyecto?
-Ya seas profesor, compañero, empresario, curioso o entusiasta de la tecnología, aquí hallarás el camino completo desde la idea inicial hasta la implementación de la solución. Todo está documentado para que puedas entender, replicar o mejorar lo realizado. Si te surge cualquier inquietud, duda técnica o quieres aportar sugerencias, te invito a revisar la documentación y contactarme al correo [drakosalazar0623@gmail.com](mailto:drakosalazar0623@gmail.com).
+# **¿Por qué deberías explorar este proyecto?**
+Ya seas profesor, compañero, empresario, curioso o entusiasta de la tecnología, aquí hallarás el camino completo desde la idea inicial hasta la implementación de la solución. Todo está documentado para que puedas entender, replicar o mejorar lo realizado. Si te surge cualquier inquietud, duda técnica o quieres aportar sugerencias, te invito a revisar la documentación y contactarme al correo [drakosalazar0623@gmail.com](mailto:drako.salazar@campusucc.edu.co).
 
+# **Gracias por visitar este repositorio, ¡no olvides explorar las distintas secciones y dejar tus comentarios! Tu opinión y retroalimentación son bien recibidas y apreciadas.**
 
