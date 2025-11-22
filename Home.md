@@ -1,4 +1,4 @@
-# ****Bienvenido al Proyecto de Registro y Seguimiento de Reclamos Empresariales****
+# ****Bienvenido al Proyecto de Registro y Seguimiento de Reclamos****
 
 ¡Hola! ¿Qué tal? Soy Drako David Salazar Torres, actualmente estudiante de Ingeniería de Software y apasionado por las soluciones tecnológicas que transforman los procesos empresariales. Si estás leyendo esto, ¡bienvenido a mi espacio de trabajo académico y profesional! Este repositorio es el corazón de mi proyecto final de semestre, donde aplicaré todo lo aprendido para construir una aplicación robusta, práctica y alineada con las necesidades reales de gestión de reclamos.
 
